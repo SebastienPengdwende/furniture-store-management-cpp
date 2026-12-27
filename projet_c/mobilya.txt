@@ -1,0 +1,10 @@
+M011 Bazali_Yatak Yatak Kumas Gri 16500 1
+M012 Mutfak_Masasi Masa Ahsap Beyaz 9500 9
+M013 Bar_Taburesi Sandalye Metal Siyah 2100 14
+M014 Ayakkabilik Dolap MDF Ceviz 4200 2
+M015 Tekli_Koltuk Koltuk Kumas Lacivert 7800 6
+M016 Sifonyer Dolap Ahsap Meserengi 11000 4
+M017 Portmanto Dolap MDF Beyaz 8400 7
+M018 Zigon_Sehpa Sehpa Ahsap Ceviz 3900 11
+M019 Oyuncu_Sandalyesi Sandalye Deri Kirmizi 6900 1
+M020 Konsol Unite MDF Antrasit 13200 5
